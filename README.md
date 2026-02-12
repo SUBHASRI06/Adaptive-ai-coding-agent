@@ -92,7 +92,7 @@ No external AI APIs are used.
 
 ⚙️ Installation
 1️⃣ Clone the Repository
-git clone https://github.com/your-username/adaptive-ai-coding-agent.git
+git clone https://github.com/SUBHASRI06/adaptive-ai-coding-agent.git
 cd adaptive-ai-coding-agent
 
 2️⃣ Create Virtual Environment
